@@ -1,9 +1,9 @@
-_Updated: Mon, 30 Nov 2026 at 09:21 PM SGT_
+_Updated: Mon, 30 Nov 2026 at 10:08 PM SGT_
 
-**🌟 Rest Is Part of the Plan, Amanda: Let's Get You Fresh for an Easy Run!**
+**🌟 Rest Is Part of the Plan, Amanda: Your Easy Run Is Waiting!**
 
 **How you're doing**
-Your 6.1 km run on 19 Nov and your strength session on 25 Nov show you're staying active, and your resting HR hit a lovely 48 on 26 Nov. 💪 Your resting HR was 62 on 29 Nov, with HRV at 57 and only 2,649 steps. That's about 8 bpm above your recent baseline of roughly 54, so your body is asking for a bit more recovery. Today's reading hasn't synced yet, so we'll let tomorrow morning's number guide us. It's been 11 days since your last run, and your fitness is still there.
+Your 6.1 km run on 19 Nov and your strength session on 25 Nov show you're staying active, and your resting HR dipped to a lovely 48 on 26 Nov. 💪 Your latest reading, 62 on 29 Nov (HRV 57, only 2,649 steps), is about 9 bpm above your recent baseline of roughly 53, so your body is asking for a little more recovery. Today's reading hasn't synced yet, so tomorrow morning's number will guide us. It's been 11 days since your last run, and your fitness hasn't gone anywhere.
 
 **Today's session**
 You have 0 runs this week, and today is a **rest day**. Rest is when your body turns training into strength. 💤 Drink plenty of water and aim for an early night.
