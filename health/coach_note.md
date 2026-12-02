@@ -1,9 +1,9 @@
-_Updated: Wed, 02 Dec 2026 at 09:55 PM SGT_
+_Updated: Wed, 02 Dec 2026 at 10:54 PM SGT_
 
 **🌟 Your Easy Run Is Ready When You Are, Amanda!**
 
 **How you're doing**
-You banked 4.1 km on 30 Nov, and that run keeps your easy-base rhythm going. 👏 Your HRV was 79 yesterday, a lovely sign that your body is adapting. Resting HR was 57, a few beats above your ~50-55 baseline. That's within normal range, so it just says to keep today gentle. Today's wellness numbers haven't synced yet. Your 165 bpm average last run was above easy range, but Singapore heat adds 10-15 bpm. This time we'll let HR lead, not pace.
+Great work banking 4.1 km on 30 Nov. 👏 Your HRV climbed to 79 yesterday (from 68 the day before), a lovely sign your body is adapting well. Resting HR was 57, a few beats above your ~50-55 baseline. That's within normal range, so it just says to keep today gentle. Today's wellness numbers haven't synced yet. Your 165 bpm average last run was above easy range, but Singapore heat adds 10-15 bpm, so this time we let HR lead, not pace.
 
 **Today's session**
 You've done 1 run this week, so an **easy run** is next, **if** you feel fresh:
