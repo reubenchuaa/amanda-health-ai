@@ -1,20 +1,20 @@
-_Updated: Sun, 06 Dec 2026 at 01:13 PM SGT_
+_Updated: Mon, 07 Dec 2026 at 01:18 AM SGT_
 
-**🌟 Two Runs Banked and Recovery Looking Good, Amanda!**
+**🌟 A Fresh Week Ahead, Amanda, and You're Starting It Strong!**
 
 **How you're doing**
-Lovely work this week: 4.1 km on Monday plus 5.7 km on Friday makes 9.8 km across two runs. 👏 Your average HR on Friday was 169 bpm, above easy range, but Singapore heat adds 10-15 bpm, so that's the weather talking, not a lack of fitness. Better still, your resting HR dropped to 57 yesterday (from 62 on 3 Dec) and HRV was a healthy 70, so your body is bouncing back nicely. Today's wellness numbers haven't synced yet.
+Your last run was Friday: 5.7 km, and that's a lovely step up from the 4.1 km on Monday. 👏 Your average HR was 169 bpm, above easy range, but Singapore heat adds 10-15 bpm, so that's the weather talking, not your fitness. Your resting HR was 57 on 5 Dec with a healthy HRV of 70, which is a great recovery signal. Today's wellness numbers haven't synced yet.
 
 **Today's session**
-Both of this week's runs are done, so your training is complete! ✅ Today is a rest day, and rest is when your body turns those runs into fitness. 💤
+No runs logged yet this week, so you have a fresh slate. 🌱 You're in an easy-base window after your half marathon. Today is a rest day, or an easy run if you feel good.
+- **If you run:** keep **HR under 150 bpm** (roughly 7:45-8:30/km as a rough guide). Walk breaks are very welcome, and slowing down is smart in the heat.
 - **Strength cue:** 2 sets of 10 slow step-ups per leg, lowering for 3 seconds. They build downhill-ready hiking legs and a more durable runner. 💪
 - **Shin care:** 2 sets of 15 slow calf raises for your left shin. Ease off if it feels sore, and see a physio if it lingers beyond 3 runs.
-- **Next run:** keep it easy with **HR under 150 bpm** (roughly 7:45-8:30/km as a rough guide). Walk breaks are very welcome.
 
 **3-Day Plan**
-- Sunday, 06 Dec: Rest, plus the gentle step-ups and calf raises above.
-- Monday, 07 Dec: A fresh week begins. Rest, or an easy run if you feel good, with HR under 150 bpm and walk breaks welcome.
-- Tuesday, 08 Dec: Rest or a gentle walk. If you ran Monday, this is your recovery day. If not, an easy run is fine, with HR under 150 bpm.
+- Monday, 07 Dec: Rest, or an easy run with HR under 150 bpm. Rest is when your body turns training into fitness. 💤
+- Tuesday, 08 Dec: Easy run (HR under 150 bpm) if you rested Monday. If you ran Monday, rest or take a gentle walk.
+- Wednesday, 09 Dec: Rest, plus the step-ups and calf raises above. If you've done only one run this week, a second easy run is fine.
 
 **This week's focus**
-You're in an easy-base window after your half marathon, where low-HR running and respected recovery build lasting durability. Two runs a week done well is a real win, so be proud of this week! 🌟
+Two relaxed, low-HR runs a week build a durable aerobic base without stressing your body. Every easy run is a win, so enjoy it! 🌟
