@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-06T17:40",
+  "synced_at": "2026-12-06T20:51",
   "workouts": [
     {
       "type": "Run",
@@ -28266,6 +28266,18 @@
           103.802666
         ]
       ]
+    },
+    {
+      "type": "WeightTraining",
+      "name": "Functional Strength Training",
+      "start": "2026-12-06T17:38:08",
+      "distance_km": 0,
+      "duration_mins": 39.6,
+      "avg_hr": 114,
+      "max_hr": 156,
+      "elevation_m": 0,
+      "calories": 101,
+      "avg_cadence": null
     }
   ],
   "daily": [
