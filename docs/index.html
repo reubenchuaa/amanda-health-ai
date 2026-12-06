@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- generated: 2026-12-07T01:53:38 SGT -->
+<!-- generated: 2026-12-07T02:31:30 SGT -->
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -23,10 +23,10 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
 .sec{font-size:0.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#475569;margin:22px 0 8px}
 /* stat grid */
 .stat-wrap{display:grid;grid-template-columns:auto 1fr;gap:8px;align-items:start}
-.acwr-card{background:#1e293b;border-radius:10px;padding:14px 16px;border:2px solid #10b981;min-width:110px;text-align:center}
+.acwr-card{background:#1e293b;border-radius:10px;padding:14px 16px;border:2px solid #ef4444;min-width:110px;text-align:center}
 .acwr-card .lbl{font-size:0.65rem;color:#64748b;text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px}
-.acwr-card .score{font-size:2.8rem;font-weight:800;color:#10b981;line-height:1}
-.acwr-card .level{font-size:0.8rem;color:#10b981;font-weight:700;margin-top:3px;text-transform:uppercase}
+.acwr-card .score{font-size:2.8rem;font-weight:800;color:#ef4444;line-height:1}
+.acwr-card .level{font-size:0.8rem;color:#ef4444;font-weight:700;margin-top:3px;text-transform:uppercase}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}
 .card{background:#1e293b;border-radius:10px;padding:12px;border:1px solid #334155}
 .card .lbl{font-size:0.65rem;color:#64748b;text-transform:uppercase;letter-spacing:.05em;margin-bottom:5px}
@@ -81,8 +81,8 @@ tr:last-child td{border-bottom:none}
   <h1>🏃‍♀️ Amanda · Training Dashboard</h1>
   <div class="sub">Kiprun Singapore Half Marathon · Target 2:30</div>
   <div class="pills">
-    <span class="pill pill-purple">🏁 -71 days to race</span>
-    <span class="pill pill-green">🔄 Data synced Mon, 07 Dec 2026 at 01:53 AM SGT</span>
+    <span class="pill pill-purple">🏁 -70 days to race</span>
+    <span class="pill pill-green">🔄 Data synced Mon, 07 Dec 2026 at 02:31 AM SGT</span>
     <span class="pill pill-blue">🤖 AI coach Mon, 07 Dec 2026 at 01:53 AM SGT</span>
   </div>
 </div>
@@ -94,12 +94,12 @@ tr:last-child td{border-bottom:none}
 <div class="stat-wrap">
   <div class="acwr-card">
     <div class="lbl">ACWR</div>
-    <div class="score">1.2</div>
-    <div class="level">Optimal</div>
+    <div class="score">2.06</div>
+    <div class="level">High load</div>
   </div>
   <div class="cards" style="margin:0">
-    <div class="card"><div class="lbl">Distance</div><div class="val" style="font-size:1.2rem">0.0 km</div><div class="sub2">0 runs · prev 9.8 km</div></div>
-    <div class="card"><div class="lbl">Elevation</div><div class="val" style="font-size:1.2rem">0 m</div><div class="sub2">gain this week</div></div>
+    <div class="card"><div class="lbl">Distance</div><div class="val" style="font-size:1.2rem">9.8 km</div><div class="sub2">2 runs · prev 0.0 km</div></div>
+    <div class="card"><div class="lbl">Elevation</div><div class="val" style="font-size:1.2rem">210 m</div><div class="sub2">gain this week</div></div>
     <div class="card"><div class="lbl">Race Target</div><div class="val" style="font-size:1.2rem">2:30</div><div class="sub2">7:06/km</div></div>
   </div>
 </div>
@@ -227,7 +227,7 @@ const opt = (ymin, ymax, dec) => ({
 });
 new Chart(document.getElementById('vol'), {
   type: 'bar',
-  data: { labels: ["Sep 07", "Sep 14", "Sep 21", "Sep 28", "Oct 05", "Oct 12", "Oct 19", "Oct 26", "Nov 02", "Nov 09", "Nov 16", "Nov 23", "Nov 30", "Dec 07"], datasets: [{ label: 'km', data: [21.3,12.2,13.1,0,0,0,4.1,3.7,4.5,3.1,6.1,0,9.8,0], backgroundColor: 'rgba(168,85,247,.6)', borderColor: '#a855f7', borderWidth: 1, borderRadius: 4 }] },
+  data: { labels: ["Aug 31", "Sep 07", "Sep 14", "Sep 21", "Sep 28", "Oct 05", "Oct 12", "Oct 19", "Oct 26", "Nov 02", "Nov 09", "Nov 16", "Nov 23", "Nov 30"], datasets: [{ label: 'km', data: [13.6,21.3,12.2,13.1,0,0,0,4.1,3.7,4.5,3.1,6.1,0,9.8], backgroundColor: 'rgba(168,85,247,.6)', borderColor: '#a855f7', borderWidth: 1, borderRadius: 4 }] },
   options: opt(0)
 });
 new Chart(document.getElementById('pace'), {
