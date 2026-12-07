@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-07T19:41",
+  "synced_at": "2026-12-07T20:05",
   "workouts": [
     {
       "type": "Run",
@@ -28277,6 +28277,18 @@
       "max_hr": 156,
       "elevation_m": 0,
       "calories": 101,
+      "avg_cadence": null
+    },
+    {
+      "type": "Ride",
+      "name": "Ride",
+      "start": "2026-12-07T19:00:29",
+      "distance_km": 7.891,
+      "duration_mins": 47.5,
+      "avg_hr": 104,
+      "max_hr": 136,
+      "elevation_m": 11.0,
+      "calories": 53,
       "avg_cadence": null
     }
   ],
