@@ -1,4 +1,4 @@
-_Updated: Tue, 08 Dec 2026 at 12:15 AM SGT_
+_Updated: Tue, 08 Dec 2026 at 12:45 AM SGT_
 
 **🌟 Lovely Consistency, Amanda!**
 
@@ -13,7 +13,7 @@ No runs yet this week, and your next one is an easy one on **Friday or later**:
 - **Effort:** **HR under 150 bpm** (roughly 7:45-8:30/km, or slower), able to chat. Walk whenever HR climbs.
 - **Why wait:** adding 3 km today would push your 7-day running load well above your 28-day average. Friday gives you a nice buffer.
 - **Route:** try somewhere flatter and softer. Your hilly 4 Dec run averaged 169 bpm in our warm climate, so this is a chance to relax the effort.
-- **Shin care:** stop if your left shin hurts, and see a physio if pain persists beyond 3 runs.
+- **Shin care:** add gentle calf raises and shin stretches. Stop if your left shin hurts, and see a physio if pain persists beyond 3 runs.
 
 **3-Day Plan**
 - Tuesday, 08 Dec: Rest and recharge.
