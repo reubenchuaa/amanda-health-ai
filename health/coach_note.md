@@ -1,9 +1,9 @@
-_Updated: Mon, 07 Dec 2026 at 10:06 AM SGT_
+_Updated: Mon, 07 Dec 2026 at 10:36 AM SGT_
 
 **🌟 A Fresh Week, Amanda: Your Consistency Is Paying Off!**
 
 **How you're doing**
-Your 5.7 km run on 4 Dec and your strength session this past weekend were a lovely way to close out last week. 👏 Your latest resting HR was 57 (5 Dec) with HRV at a healthy 70, which are solid recovery signals. Today's wellness numbers haven't synced yet, so I'll keep the plan steady. That 4 Dec run averaged 169 bpm, which is high, but Singapore heat adds 10-15 bpm. It's simply a cue to add walk breaks. 💛
+Your 5.7 km run on 4 Dec was a lovely way to close out last week. 👏 Your latest resting HR was 57 (5 Dec) with HRV at a healthy 70, which are solid recovery signals. Today's wellness numbers haven't synced yet, so I'm keeping the plan steady. That 4 Dec run averaged 169 bpm, which is high, but Singapore heat adds 10-15 bpm. It's simply a cue to add walk breaks. 💛
 
 **Today's session**
 No runs yet this week, so an **easy run** is next, and today is optional. If you feel good, go for it. If not, rest is productive adaptation time. 💤
