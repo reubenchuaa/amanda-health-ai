@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-07T16:04",
+  "synced_at": "2026-12-07T18:45",
   "workouts": [
     {
       "type": "Run",
@@ -30322,10 +30322,10 @@
     },
     {
       "date": "2026-12-06",
-      "resting_hr": null,
-      "hrv": null,
+      "resting_hr": 56,
+      "hrv": 69.0,
       "sleep_hours": null,
-      "steps": null,
+      "steps": 5866,
       "calories_burned": null
     },
     {
