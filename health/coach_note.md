@@ -1,12 +1,12 @@
-_Updated: Wed, 09 Dec 2026 at 02:54 PM SGT_
+_Updated: Wed, 09 Dec 2026 at 03:39 PM SGT_
 
-**🌟 Fresh Legs, Strong Heart, Amanda!**
+**🌟 Fresh Legs and a Strong Heart, Amanda!**
 
 **How you're doing**
-Your body is in a lovely place: resting HR has eased from 56 to 55 to 54 bpm over 6-8 Dec, and HRV was a healthy 76 on 8 Dec. 👏 Those are signs you're absorbing your training well. It's been five days since your 5.7 km run (about 135 m of climbing in Singapore heat), so your legs should be feeling rested and ready. 💛
+Your recovery signs look lovely: resting HR eased from 55 to 54 bpm on 7-8 Dec, and HRV was a healthy 76 on 8 Dec. 👏 You've also stayed active with two strength sessions (6 and 8 Dec) and an easy 7.9 km ride. It's been five days since your 5.7 km run, so your legs should be rested and ready. 💛
 
 **Today's session**
-**Rest day.** You've done 0 runs this week, and that's perfectly fine. Rest is when your body turns training into fitness, so today is productive time.
+**Rest day.** You have 0 runs this week, and that's perfectly fine. Rest is when your body turns training into fitness, so today is productive time.
 
 Your next run is an easy one, coming up on Friday:
 - **Distance:** about 3 km
@@ -16,7 +16,7 @@ Your next run is an easy one, coming up on Friday:
 
 **3-Day Plan**
 - Wednesday, 09 Dec: Rest and recharge.
-- Thursday, 10 Dec: No run. If your legs feel fresh, do 2 sets of 15 gentle calf raises. They build ankle resilience, stronger hiking legs and a more durable runner.
+- Thursday, 10 Dec: No run. If your legs feel fresh, do 2 sets of 15 slow calf raises (3 seconds down). They build ankle resilience, stronger hiking legs and a more durable runner.
 - Friday, 11 Dec: Easy 3 km, HR under 150. Running over the weekend instead is perfectly fine too.
 
 **This week's focus**
