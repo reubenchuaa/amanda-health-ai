@@ -1,23 +1,23 @@
-_Updated: Sat, 12 Dec 2026 at 01:16 AM SGT_
+_Updated: Sun, 13 Dec 2026 at 11:56 PM SGT_
 
-**🌟 A Fresh Saturday, Ready When You Are, Amanda!**
+**🌟 Great Run on Friday, Amanda: Let's Round Off the Week Gently!**
 
 **How you're doing**
-Your last run on 4 Dec was a lovely 5.7 km with about 135 m of climbing, and you've stayed active since with strength sessions on 6 and 8 Dec and a ride on 7 Dec. 👏 Your resting HR was a calm 54 bpm on 10 Dec. HRV dipped from 82 to 59 that day, so let how you feel guide you (no newer readings yet). Your 4 Dec average HR of 169 is understandable with hills and heat, and today is a nice chance to take it gentler.
+Well done on your 4.4 km run on 11 Dec, a solid return after your 5.7 km on 4 Dec! 👏 Your average HR was 172 bpm, which is high but understandable with Singapore's heat. It's also a sign that your next run is the perfect chance to go easier. Your resting HR has stayed steady at 54-55 bpm over the last few days, a lovely recovery signal. HRV is bouncing around (63 on 12 Dec), so let how you feel guide you.
 
 **Today's session**
-**Easy run, about 3 km.** It's been eight days since your last run, so a relaxed restart is ideal.
-- **Effort:** **HR under 150 bpm** (roughly 7:45-8:30/km, or slower). You should be able to chat.
-- **Why:** easy running builds your aerobic base without tiring you out. Walk breaks are a smart way to keep HR down.
-- **Route:** flat and soft, in the cooler morning or evening.
-- **Shin care:** stretch your shins gently first. Stop if your left shin hurts, and see a physio if pain persists beyond 3 runs.
+You've done 1 run this week, so today is a chance for an **easy run, about 3-4 km**, if you're feeling good.
+- **Effort:** **keep HR under 150 bpm** (roughly 7:45-8:30/km, or slower). You should be able to chat.
+- **Why:** keeping most of your running easy builds your aerobic base without taxing your body. Walk breaks are a smart tool to keep HR down.
+- **Route:** flat and soft, in the cooler evening.
+- **Shin care:** stretch your left shin gently first. Stop if it hurts, and see a physio if pain persists beyond 3 runs.
 
-If you're tired or today is busy, rest and enjoy this run tomorrow instead.
+Tired or busy? Rest is productive adaptation time, and an easy run tomorrow or Tuesday is just as good.
 
 **3-Day Plan**
-- Saturday, 12 Dec: Easy 3 km, HR under 150.
-- Sunday, 13 Dec: Rest (or your easy 3 km if you skipped today).
-- Monday, 14 Dec: Rest from running. Try 2 sets of 12 slow squats (3 seconds down) to build strong hiking legs and a more durable runner.
+- Sunday, 13 Dec: Easy 3-4 km, HR under 150 (or rest if you're tired).
+- Monday, 14 Dec: Rest from running. Try 2 sets of 12 slow eccentric squats (3 seconds down). They build hiking legs and a more durable runner.
+- Tuesday, 15 Dec: Easy 3-4 km, HR under 150, if you skipped Sunday. Otherwise rest.
 
 **This week's focus**
-In this post-race recovery window, the goal is to enjoy easy, comfortable running that keeps your fitness ticking over, and even one short run this weekend is a win. You've got this! 🌈
+In this post-race window, the goal is easy, comfortable running that keeps your fitness ticking over, and every run you log is a win. You're doing wonderfully! 🌈
