@@ -1,9 +1,9 @@
-_Updated: Mon, 14 Dec 2026 at 12:34 AM SGT_
+_Updated: Mon, 14 Dec 2026 at 07:29 PM SGT_
 
 **🌟 A Fresh Week, Amanda: Let's Build on Your Friday Run!**
 
 **How you're doing**
-Well done on your 4.4 km run on 11 Dec, which follows your 5.7 km on 4 Dec. That's steady, consistent running! 👏 Your average HR of 172 bpm was high, but Singapore's heat explains a lot of that. It's also a good reason to keep your next run properly easy. Your resting HR has stayed at 54-55 bpm over the past week (58 on 9 Dec), which is a lovely, stable recovery signal. HRV has been bouncing around (63 on 12 Dec), so let how you feel guide you.
+Well done on your 4.4 km run on 11 Dec, which follows your 5.7 km on 4 Dec. That's steady, consistent running! 👏 Your average HR of 172 bpm was high, but Singapore's heat explains a lot of that. It's also a good reason to keep your next run properly easy. Your resting HR has stayed at 54-55 bpm this past week (one blip of 58 on 9 Dec), which is a lovely, stable recovery signal. HRV was 63 on 12 Dec and has been bouncing around, so let how you feel guide you.
 
 **Today's session**
 It's a fresh week with 0 runs so far, so your next run is an **easy run of about 3-4 km**, whenever suits you today or tomorrow.
