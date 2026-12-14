@@ -1,14 +1,14 @@
-_Updated: Mon, 14 Dec 2026 at 07:30 PM SGT_
+_Updated: Mon, 14 Dec 2026 at 08:39 PM SGT_
 
-**🌟 A Fresh Week, Amanda: Let's Build on Your Friday Run!**
+**🌟 A Fresh Week, Amanda: Your Easy Run Is Waiting!**
 
 **How you're doing**
-Well done on your 4.4 km run on 11 Dec. It follows your 5.7 km on 4 Dec, so you're staying consistent! 👏 Your average HR of 172 bpm was high, but Singapore's heat explains a lot of that, which is a good reason to keep your next run properly easy. Your resting HR has stayed at 54-55 bpm (one blip of 58 on 9 Dec), a lovely, stable recovery signal. HRV was 63 on 12 Dec and bounces around a bit, so let how you feel guide you.
+Well done on your 4.4 km run on 11 Dec, which follows your 5.7 km on 4 Dec. That's lovely consistency! 👏 Your avg HR of 172 bpm was high, but Singapore's heat explains a lot of that, so let's keep the next run properly easy. Your resting HR was 54-55 bpm on 11-12 Dec, a steady recovery signal. HRV was 63 on 12 Dec, and there's no new wellness data for 13-14 Dec yet.
 
 **Today's session**
 You have 0 runs so far this week, so your next run is an **easy run of about 3-4 km**, today or tomorrow, whenever suits you.
 - **Effort:** **keep HR under 150 bpm** (roughly 7:45-8:30/km, or slower). You should be able to chat comfortably.
-- **Why:** easy running builds your aerobic base without taxing your body. Walk breaks are a smart tool for keeping HR down.
+- **Why:** easy running builds your aerobic base without taxing your body. Walk breaks are a smart way to keep HR down.
 - **Route:** flat and soft, in the cooler evening.
 - **Shin care:** stretch your left shin gently first. Stop if it hurts, and see a physio if the pain persists beyond 3 runs.
 
