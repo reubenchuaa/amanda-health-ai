@@ -1,23 +1,21 @@
-_Updated: Wed, 16 Dec 2026 at 11:27 PM SGT_
+_Updated: Thu, 17 Dec 2026 at 03:07 PM SGT_
 
-**🌿 Amanda, Rest Day Today, and Tomorrow's Easy Run Is Something to Look Forward To!**
+**🌟 Amanda, Your Calm 146 bpm Run Shows Your Body Is Bouncing Back, and Today It's Your Turn Again!**
 
 **How you're doing**
-Your 2.8 km on 15 Dec was a lovely, controlled easy run. Your average HR was 146 bpm, under your 150 easy ceiling and well down from 172 bpm on 11 Dec. That's real progress! Your recovery signs look good too: resting HR dropped from 62 to 57 bpm between 14 and 15 Dec (your usual is about 54-55), and HRV rose from 56 to 67. Today's numbers haven't synced yet, so check how you feel before tomorrow.
+Your 2.8 km on 15 Dec was beautifully controlled: 146 bpm average, under your 150 easy ceiling and well down from 172 bpm on 11 Dec. Your recovery looks solid too. Resting HR was 58 yesterday, close to your usual ~56, and HRV climbed again from 67 to 75. Two days of rest have set you up nicely for today.
 
 **Today's session**
-**Rest day.** You've done 1 run this week, and today is when your body turns that effort into fitness. 💪
-- An easy walk is welcome. Keep drinking plenty of water.
-- Shin care: do some slow calf raises and gentle left shin stretches. Stop if anything feels sharp, and see a physio if the pain lasts beyond 3 runs.
-
-**Next run:** an **easy 4-5 km**.
-- **Effort:** **keep HR under 150 bpm** (roughly 7:45-8:30/km, or slower). You should be able to chat comfortably.
-- Walk breaks are a smart way to keep your HR down. A flat, soft route on a cooler evening is ideal.
+**Easy 3 km** (your second run this week). Since the half marathon your weekly km have been low, so we're building back gently. Today's run is about 3 km instead of 4-5 km so the jump from last week stays small and your shin stays happy.
+- **Keep HR under 150 bpm** (roughly 8:00-9:00/km or slower). You should be able to chat the whole way.
+- Walk breaks whenever your HR creeps up are smart, not a step back. A flat, soft route on a cooler evening is ideal.
+- If you wake up feeling flat, or your resting HR is above about 61, swap this for a walk and run tomorrow.
+- Shin care: do slow calf raises and gentle left shin stretches afterwards. If shin pain lasts beyond 3 runs, see a physio.
 
 **3-Day Plan**
-- Wednesday, 16 Dec: Rest. Do gentle shin stretches and take an optional walk.
-- Thursday, 17 Dec: Easy 4-5 km with HR under 150, if your resting HR is around 54-57 and you feel fresh. If not, rest one more day.
-- Friday, 18 Dec: Rest. Try 2 sets of 12 slow eccentric squats (3 seconds down). They build hiking legs and make you a more durable runner.
+- Thursday, 17 Dec: Easy 3 km with HR under 150 (walk breaks welcome)
+- Friday, 18 Dec: Rest. Do 2 sets of 12 slow eccentric squats (3 seconds down). They build hiking legs and make you a more durable runner 🦵
+- Saturday, 19 Dec: Rest, or take a relaxed walk. Rest is when your body turns this week's runs into fitness.
 
 **This week's focus**
-Your half marathon is done, so relaxed easy running keeps your fitness ticking over while your body fully recovers. You're doing exactly that, so keep enjoying every step! 🌈
+In this post-race recovery window, short, easy, low-HR runs rebuild your base without stressing your body. You're doing exactly that, and every calm kilometre counts! 💚
