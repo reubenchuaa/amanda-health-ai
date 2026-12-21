@@ -1,20 +1,21 @@
-_Updated: Sat, 19 Dec 2026 at 12:23 AM SGT_
+_Updated: Mon, 21 Dec 2026 at 11:29 AM SGT_
 
-**🌿 Weekend Easy Run Day, Amanda! One Calm 2 km to Close a Lovely Week**
+**🎄 Fresh Week, Fresh Legs, Amanda! Your Body Is Primed for a Calm Christmas-Week Run**
 
 **How you're doing**
-Your 2.8 km on 15 Dec was a real pacing win. You averaged 146 bpm, under your 150 easy ceiling and 26 bpm calmer than 11 Dec's 172, which shows your aerobic engine is adapting. You followed it with a strong 37-minute strength session on 17 Dec. Your last synced resting HR was 60 bpm (17 Dec), within 5 bpm of your ~56 baseline. Today's wellness data hasn't synced yet, so check in with how you feel, and if you're well rested, you're good to go.
+Your recovery numbers look excellent: resting HR dropped to **50 bpm** on 20 Dec, about 6 bpm *below* your ~56 baseline, and HRV was a healthy 72. That's a well-rested body. Your last run (2.8 km on 15 Dec at **146 bpm**, under your 150 easy ceiling) was your calmest effort yet, and you backed it up with a 37-minute strength session on 17 Dec. It's been 6 days since that run, so your legs are fully recharged and ready.
 
 **Today's session**
-**Easy 2 km, your second run of the week.** That brings the week to ~4.8 km, up from 4.4 km last week (+9%, inside the 10% guideline). Your 7-day/28-day load ratio is ~0.7, comfortably under the 1.3 caution line.
-- **Keep HR under 150 bpm**, roughly 9:00–10:00/km. Slower is totally fine, and you should be able to chat the whole way.
-- Walk whenever your HR drifts up. Singapore heat adds 10–15 bpm, so never push through it. A cool morning or evening on a flat, soft route is ideal.
-- Shin care: afterwards, do slow calf raises and gentle left shin stretches. If shin pain lasts beyond 3 runs, please see a physio.
+**Rest day 😴.** A new week starts with 0 runs logged, which is exactly where we planned to be. Rest is when your body banks last week's work. Your next run is an **easy 3 km** whenever it suits you:
+- **Keep HR under 150 bpm**, roughly 9:00–10:00/km. Slower is perfectly fine, and you should be able to chat the whole way.
+- Walk breaks whenever HR drifts up. Singapore heat adds 10–15 bpm, so never push through it.
+- Last week came to 2.8 km, so 3 km is a gentle +6% (inside the 10% guideline). Your 7-day/28-day load ratio is ~0.7, well under the 1.3 caution line.
+- Shin care: slow calf raises and gentle left shin stretches afterwards, and choose soft, flat routes. If shin pain lasts beyond 3 runs, please see a physio.
 
 **3-Day Plan**
-- Saturday, 19 Dec: Easy 2 km, HR under 150 🏃‍♀️
-- Sunday, 20 Dec: Rest + 2 sets of 10 slow step-ups per leg and 2×15 calf raises. These build your hiking legs and make you a more durable runner 🦵
-- Monday, 21 Dec: Rest 😴 A fresh week begins. Your body is busy adapting, so rest counts as training too.
+- Monday, 21 Dec: Rest 😴 Recovery is training too
+- Tuesday, 22 Dec: Easy 3 km, HR under 150 🏃‍♀️
+- Wednesday, 23 Dec: Rest + 2 sets of 10 slow reverse lunges per leg (3 seconds down). They build your hiking legs and knee stability, and make you a more durable runner 🦵
 
 **This week's focus**
-In this post-race recovery window, calm kilometres below 150 bpm rebuild the aerobic base your next goal will grow from. Two easy runs plus strength make a beautifully balanced week, and I'm so proud of your consistency! 💚
+In this post-race recovery window, relaxed kilometres under 150 bpm keep your aerobic base growing without stress. One calm run plus strength is a beautiful festive week, and I'm so proud of how steadily you keep showing up! 💚
