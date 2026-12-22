@@ -1,4 +1,4 @@
-_Updated: Tue, 22 Dec 2026 at 03:45 PM SGT_
+_Updated: Tue, 22 Dec 2026 at 07:01 PM SGT_
 
 **🎄 Fresh Legs and a Festive Easy 3 km Are Waiting for You, Amanda!**
 
