@@ -1,3 +1,5 @@
+_Updated: Wed, 23 Dec 2026 at 08:21 AM SGT_
+
 **🎄 Fresh Legs and a Festive Easy 3 km: Today's the Day, Amanda!**
 
 **How you're doing**
