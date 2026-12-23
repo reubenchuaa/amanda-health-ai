@@ -1,21 +1,20 @@
-_Updated: Wed, 23 Dec 2026 at 08:21 AM SGT_
+_Updated: Wed, 23 Dec 2026 at 11:44 PM SGT_
 
-**🎄 Fresh Legs and a Festive Easy 3 km: Today's the Day, Amanda!**
+**🎄 Listening to Your Body Is a Skill, and You're Getting It Right, Amanda!**
 
 **How you're doing**
-Your recovery signals look great. Resting HR averaged **56 bpm** from 16 to 21 Dec, and your latest reading (**59** on 21 Dec) is only 3 bpm above that, well inside the safe range. HRV was a healthy **74**. Your last run on 15 Dec (2.8 km at **146 bpm**) stayed comfortably under your 150 easy ceiling, and your 17 Dec strength session is banked too 💪 It's been 8 days since that run, so your legs are well rested and ready.
+Your base is solid: your last run on 15 Dec (2.8 km at **146 bpm**) stayed nicely under your 150 easy ceiling, and your 17 Dec strength session is banked 💪 One thing has changed since yesterday's note, though. Your resting HR jumped to **71 bpm** on 22 Dec, which is **15 bpm above** your 16–21 Dec average of **56**, and HRV dropped to **39** (it's usually around 70). That pattern usually means your body is dealing with something: a bug, poor sleep, stress or festive busyness. It's not lost fitness, just a signal worth respecting.
 
 **Today's session**
-**Easy 3 km 🏃‍♀️.** You haven't run yet this week, so this one relaxed run is all the week needs:
-- **Keep HR under 150 bpm**, roughly 9:00–10:00/km. Slower is completely fine. You should be able to chat the whole way.
-- Walk whenever your HR creeps up. Singapore heat adds 10–15 bpm, so never push through it.
-- 3 km is about 7% more than last week's 2.8 km, which keeps you inside the 10% guideline.
-- **Shin care:** pick soft, flat routes. Afterwards, do slow calf raises and gentle left-shin stretches. If shin pain lasts beyond 3 runs, please see a physio.
+**Rest day 😴** We're moving today's easy 3 km back a little. Running with resting HR this high adds stress your body can't absorb right now, and resting today protects the whole week.
+- Drink plenty of water, sleep early, and take a gentle walk only if you feel like one.
+- **Neck check:** if you have any fever, body aches or chest symptoms, no exercise at all (strength included) until they clear.
+- **Shin care** still applies when you return: soft, flat routes, plus calf raises and shin stretches afterwards.
 
 **3-Day Plan**
-- Wednesday, 23 Dec: Easy 3 km, HR under 150 🏃‍♀️
-- Thursday, 24 Dec: Rest + 2 sets of 10 slow reverse lunges per leg (3 seconds down). They build your hiking legs and knee stability, and they make you a more durable runner 🦵
-- Friday, 25 Dec: Rest 😴 Merry Christmas! Rest days are when your body turns today's run into fitness 🎁
+- Wednesday, 23 Dec: Rest + hydrate 😴
+- Thursday, 24 Dec: Rest. If you feel fully well, you can do 2 sets of 10 slow reverse lunges per leg (3 seconds down) to keep building your hiking legs 🦵
+- Friday, 25 Dec: Easy 3 km, **HR under 150** (roughly 9:00–10:00/km), but only if resting HR is back to about 61 or lower and you feel good. Otherwise rest and enjoy Christmas 🎁
 
 **This week's focus**
-You're in your post-race recovery window, where calm kilometres under 150 bpm rebuild your aerobic base without adding stress. One easy run and a little strength make a perfect festive week, and I'm so proud of you for keeping the habit going! 💚
+You're in your post-race recovery window, and easy running only pays off when your body is ready to absorb it, so a couple of quiet days now is smart training. You're doing brilliantly, and that run will be waiting for you 💚
