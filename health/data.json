@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-27T03:59",
+  "synced_at": "2026-12-27T10:17",
   "workouts": [
     {
       "type": "Run",
@@ -31356,6 +31356,18 @@
           103.85308
         ]
       ]
+    },
+    {
+      "type": "Walk",
+      "name": "Walk",
+      "start": "2026-12-26T11:53:29",
+      "distance_km": 1.717,
+      "duration_mins": 22.6,
+      "avg_hr": 121,
+      "max_hr": 139,
+      "elevation_m": 15.0,
+      "calories": 61,
+      "avg_cadence": 51.2
     }
   ],
   "daily": [
@@ -33560,6 +33572,14 @@
     },
     {
       "date": "2026-12-26",
+      "resting_hr": 57,
+      "hrv": 64.0,
+      "sleep_hours": null,
+      "steps": 14462,
+      "calories_burned": null
+    },
+    {
+      "date": "2026-12-27",
       "resting_hr": null,
       "hrv": null,
       "sleep_hours": null,
