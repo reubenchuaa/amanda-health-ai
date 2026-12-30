@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-30T19:31",
+  "synced_at": "2026-12-30T20:55",
   "workouts": [
     {
       "type": "Run",
@@ -30344,6 +30344,18 @@
       "avg_cadence": null
     },
     {
+      "type": "Walk",
+      "name": "Walk",
+      "start": "2026-12-26T11:53:29",
+      "distance_km": 1.717,
+      "duration_mins": 22.6,
+      "avg_hr": 121,
+      "max_hr": 139,
+      "elevation_m": 15.0,
+      "calories": 61,
+      "avg_cadence": 51.2
+    },
+    {
       "type": "Run",
       "name": "Run",
       "start": "2026-12-26T11:14:56",
@@ -31356,18 +31368,6 @@
           103.85308
         ]
       ]
-    },
-    {
-      "type": "Walk",
-      "name": "Walk",
-      "start": "2026-12-26T11:53:29",
-      "distance_km": 1.717,
-      "duration_mins": 22.6,
-      "avg_hr": 121,
-      "max_hr": 139,
-      "elevation_m": 15.0,
-      "calories": 61,
-      "avg_cadence": 51.2
     }
   ],
   "daily": [
