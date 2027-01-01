@@ -1,19 +1,19 @@
-_Updated: Fri, 01 Jan 2027 at 04:55 PM SGT_
+_Updated: Sat, 02 Jan 2027 at 01:51 AM SGT_
 
-**🎆 Happy New Year, Amanda! Your First Run of 2027 Is Tonight**
+**🌅 A Fresh Weekend for Your First Run of 2027, Amanda!**
 
 **How you're doing**
-You closed out 2026 with steady recovery markers: resting HR was **56** on 31 Dec, right in your recent **55–56** range, and HRV was a healthy **65**. It's been **6 days** since your Boxing Day **3.2 km**. That run averaged **165 bpm** in late-morning heat with **77 m** of climbing, so tonight's run should be flat, cool and gentle.
+Your body is well rested: resting HR was **56** on 31 Dec and HRV was **65**, both right in your steady recent range. It's been **7 days** since your Boxing Day **3.2 km**. That one averaged **165 bpm** in late-morning heat with **77 m** of climbing, so a cooler, flatter run will feel much kinder. New Year's Day didn't happen, and that's completely fine. The week is still open.
 
 **Today's session**
-You haven't run yet this week, so today is an **easy 3 km with HR under 150** (roughly 9:30–10:30/km). Go in the evening when it's cooler. If your HR goes above 150, walk until it settles. If tonight doesn't work out, tomorrow is just as good.
-- **Shin care:** pick soft, flat routes, then do calf raises and shin stretches afterwards.
-- About 6 km this week is a big percentage jump from last week's 3.2 km, but it's still well below your usual base. It's safe as long as both runs stay easy.
+You have **0 runs** so far this week, so today is a good day for an **easy 3 km with HR under 150** (roughly 9:30–10:30/km). Go early morning or evening to stay out of the heat. If your HR goes above 150, walk until it settles. Walk breaks are smart pacing, not failure.
+- **Shin care:** choose soft, flat routes like park connectors, then do calf raises and shin stretches afterwards.
+- Even with two runs, this week stays well under your normal base, so easy running keeps it safe.
 
 **3-Day Plan**
-- Friday, 01 Jan: Easy 3 km, **HR under 150** 🏃‍♀️ (evening, when it's cooler)
-- Saturday, 02 Jan: Rest and light strength 🦵 Do 2 × 10 **slow step-ups** on a sturdy step, taking 3 seconds to lower each time. They build hiking-strong legs and make you a more durable runner. Rest is training too.
-- Sunday, 03 Jan: Easy 3 km, **HR under 150**. Swap it for rest if Friday's run left you sore.
+- Saturday, 02 Jan: Easy 3 km, **HR under 150** 🏃‍♀️ (cool part of the day)
+- Sunday, 03 Jan: Rest and light strength 🦵 Do 2 × 10 **slow step-ups**, taking 3 seconds to lower each time. They build hiking-strong legs and make you a more durable runner. Rest is training too.
+- Monday, 04 Jan: Easy 3 km, **HR under 150**. This is the first run of a fresh week. Swap it for rest if Saturday left you sore.
 
 **This week's focus**
-You're still in your post-race recovery window, so every run stays easy. Low-HR running rebuilds your aerobic base without adding stress, and that base is what your next big goal will be built on. New year, same strong runner. Let's go 💚
+You're still in your post-race recovery window, and low-HR running rebuilds your aerobic base without adding stress. One gentle run at a time is how this year's progress starts 💚
